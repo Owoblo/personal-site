@@ -447,13 +447,16 @@
       "firstPublishedAt": "2026-12-13T09:26:23.147Z",
       "thoughtId": "eb21f790-e89c-4dfd-bf12-15caf6712abc",
       "_newsletter": {
-        "status": "pending",
+        "status": "queued",
         "mode": "send",
         "requestId": "6f963098-b113-431c-becc-9f25057b6643",
         "requestedAt": "2026-12-13T09:26:23.147Z",
-        "attempts": 0,
+        "attempts": 1,
         "subject": "The Spiritual Controls the Physical. But Not in the Way You've Been Told.",
-        "body": "<!-- buttondown-editor-mode: fancy --><p>I’ve published a new thought.</p><h2>The Spiritual Controls the Physical. But Not in the Way You've Been Told.</h2><p>.</p><p><a href=\"https://johnowolabi.com/post/spiritual/\">Read the thought →</a></p><p>— John</p>"
+        "body": "<!-- buttondown-editor-mode: fancy --><p>I’ve published a new thought.</p><h2>The Spiritual Controls the Physical. But Not in the Way You've Been Told.</h2><p>.</p><p><a href=\"https://johnowolabi.com/post/spiritual/\">Read the thought →</a></p><p>— John</p>",
+        "provider": "ses",
+        "emailId": "6f963098-b113-431c-becc-9f25057b6643",
+        "queuedAt": "2026-12-13T09:26:24.562Z"
       }
     }
   ]
