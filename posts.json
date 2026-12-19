@@ -471,13 +471,16 @@
       "firstPublishedAt": "2026-12-19T23:03:32.560Z",
       "thoughtId": "620d2c70-c71d-42f0-96ed-3175e0c70a43",
       "_newsletter": {
-        "status": "pending",
+        "status": "queued",
         "mode": "send",
         "requestId": "afef767d-26e4-4e3f-bad0-f0a15ef59332",
         "requestedAt": "2026-12-19T23:03:32.560Z",
-        "attempts": 0,
+        "attempts": 1,
         "subject": "I Had a Different Year in Mind",
-        "body": "<!-- buttondown-editor-mode: fancy --><p>I’ve published a new thought.</p><h2>I Had a Different Year in Mind</h2><p>.</p><p><a href=\"https://johnowolabi.com/post/different-year/\">Read the thought →</a></p><p>— John</p>"
+        "body": "<!-- buttondown-editor-mode: fancy --><p>I’ve published a new thought.</p><h2>I Had a Different Year in Mind</h2><p>.</p><p><a href=\"https://johnowolabi.com/post/different-year/\">Read the thought →</a></p><p>— John</p>",
+        "provider": "ses",
+        "emailId": "afef767d-26e4-4e3f-bad0-f0a15ef59332",
+        "queuedAt": "2026-12-19T23:03:34.167Z"
       }
     }
   ]
